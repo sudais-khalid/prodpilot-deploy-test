@@ -1,0 +1,10 @@
+@use '../functions/color' as *;
+
+/* Typography Variables */
+
+$font-primary: 'Lato', sans-serif;
+
+/* Color Variables */
+
+$text-color: color(neutral, 700);
+$text-color-light: color(neutral, 500);
