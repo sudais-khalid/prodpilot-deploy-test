@@ -1,0 +1,8 @@
+node_modules
+.vscode
+.nyc_output
+.scannerwork
+coverage
+.env
+.env.production
+!.env.example
