@@ -1,0 +1,13 @@
+[
+    {
+        "action": "remove",
+        "files": [
+            "LICENSE-APACHE",
+            "LICENSE-MIT",
+            "DEPLOY.md",
+            "README.md",
+            "AGENTS.md",
+            "netlify.toml"
+        ]
+    }
+]
