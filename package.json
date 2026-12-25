@@ -1,0 +1,43 @@
+{
+  "name": "quickthumb",
+  "version": "0.0.12",
+  "description": "On the fly, thumbnail creation middleware for express.",
+  "author": "Zach Ivester <zivester@gmail.com>",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/simple-test.js",
+    "start": "node test/express-test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zivester/node-quickthumb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zivester/node-quickthumb/issues"
+  },
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "http://github.com/zivester/node-quickthumb/raw/master/LICENSE"
+    }
+  ],
+  "keywords": [
+    "thumb",
+    "thumbnail",
+    "image",
+    "imagemagick",
+    "timthumb",
+    "timthumb.php",
+    "resize"
+  ],
+  "dependencies": {
+    "imagemagick": "git://github.com/rsms/node-imagemagick.git",
+    "mkdirp": "~0.3.3"
+  },
+  "devDependencies": {
+    "express": "^4.14.0"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  }
+}
