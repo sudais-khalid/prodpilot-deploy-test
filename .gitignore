@@ -1,0 +1,10 @@
+# Project dependencies
+.cache
+node_modules
+
+# Build directory
+/dist
+.DS_Store
+.env
+.env.production
+!.env.example
