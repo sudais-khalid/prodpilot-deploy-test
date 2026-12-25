@@ -1,0 +1,13 @@
+/log/*.log
+/tmp
+.DS_Store
+.idea/
+.sass-cache
+*~
+node_modules
+.env  
+npm-debug.log
+.tool-versions
+.env
+.env.production
+!.env.example
