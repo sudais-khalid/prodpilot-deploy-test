@@ -1,0 +1,29 @@
+{
+  "name": "node-web-scraper",
+  "version": "0.1.1",
+  "author": {
+    "name": "Evgheni Chiriliuc",
+    "email": "ec.developer@gmail.com"
+  },
+  "private": false,
+  "scripts": {
+    "start": "node app"
+  },
+  "dependencies": {
+    "mongoose": "^3.8.12",
+    "socket.io": "^1.0.6",
+    "underscore": "^1.6.0",
+    "jsdom": "^0.11.1",
+    "ejs": "^1.0.0",
+    "express-partials": "^0.3.0",
+    "express": "^3.13.0",
+    "cors": "^2.8.5",
+    "helmet": "^8.1.0",
+    "pino": "^10.0.0",
+    "pino-http": "^11.0.0",
+    "prom-client": "^15.1.0"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  }
+}
