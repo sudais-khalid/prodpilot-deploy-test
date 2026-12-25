@@ -1,0 +1,13 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+pack
+app/*
+!app/package.json
+!app/yarn.lock
+!app/package-lock.json
+.env
+.env.production
+!.env.example
