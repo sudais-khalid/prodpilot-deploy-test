@@ -1,0 +1,6 @@
+{
+  "name": "express4-factory",
+  "dependencies": {
+    "express": "4"
+  }
+}
