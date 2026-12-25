@@ -1,0 +1,6 @@
+.DS_Store
+node_modules
+example/tmp/*
+.env
+.env.production
+!.env.example
