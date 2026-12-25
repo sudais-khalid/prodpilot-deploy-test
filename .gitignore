@@ -1,0 +1,8 @@
+.idea/
+/node_modules
+access.log
+yarn.lock
+package-lock.json
+.env
+.env.production
+!.env.example
