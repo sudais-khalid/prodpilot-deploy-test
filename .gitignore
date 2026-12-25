@@ -1,0 +1,13 @@
+*.log
+npm-debug.log*
+node_modules/
+dist/
+coverage/
+.npm
+.vscode
+.idea
+.DS_Store
+.claude
+.env
+.env.production
+!.env.example
