@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+tmp
+*.sublime-project
+*.sublime-workspace
+.env
+.env.production
+!.env.example
